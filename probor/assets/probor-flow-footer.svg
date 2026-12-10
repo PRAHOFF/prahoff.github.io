@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800" preserveAspectRatio="none">
+<defs><path id="band" d="M-70 770C170 467 366 337 591 344c286 9 455 117 921-149v123c-419 296-659 146-927 154C360 478 164 591-70 841Z"/><path id="current" d="M-20 174c244 17 510 244 774 317 292 80 546-80 758-167-198 138-461 318-780 223C456 466 213 222-20 174Z"/>
+<linearGradient id="tint" x1="0%" y1="26%" x2="100%" y2="62%"><stop stop-color="#20235b" stop-opacity="0"/><stop offset=".18" stop-color="#3850c8" stop-opacity=".48"/><stop offset=".49" stop-color="#5ebcff" stop-opacity=".40"/><stop offset=".75" stop-color="#3850c8" stop-opacity=".31"/><stop offset="1" stop-color="#20235b" stop-opacity="0"/></linearGradient>
+<linearGradient id="depth" x2="0%" y2="100%"><stop stop-color="#20235b" stop-opacity=".4"/><stop offset=".30" stop-color="#5ebcff" stop-opacity=".25"/><stop offset=".57" stop-color="#5ebcff" stop-opacity="0"/><stop offset="1" stop-color="#20235b" stop-opacity=".29"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#20235b" stop-opacity="0"/><stop offset=".4" stop-color="#5ebcff" stop-opacity=".49"/><stop offset=".65" stop-color="#3850c8" stop-opacity=".32"/><stop offset="1" stop-color="#20235b" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><use href="#band"/><use href="#current"/></clipPath><filter id="silk" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".8 .25" numOctaves="2" seed="23" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+</defs>
+<use href="#band" fill="url(#tint)" stroke="url(#edge)" stroke-width="1.5"/><use href="#band" fill="url(#depth)" opacity=".42"/>
+<use href="#current" fill="url(#tint)" stroke="url(#edge)" stroke-width="1.7" opacity=".65"/>
+<rect width="100%" height="100%" clip-path="url(#clip)" filter="url(#silk)" opacity=".06" style="mix-blend-mode:soft-light"/>
+</svg>

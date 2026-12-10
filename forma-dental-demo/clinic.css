@@ -1,0 +1,64 @@
+.site-nav { gap: clamp(13px, 2.45vw, 37px); }
+.header-row { column-gap: 13px; }
+.clinic-team { background: #f5f7fb; }
+.clinic-documents { background: #eaf0fa; }
+.clinic-location { background: #f7f8fb; }
+.clinic-heading { grid-template-columns: minmax(0, 1fr) minmax(190px, .39fr); gap: 20px; }
+.clinic-heading > p { align-self: end; justify-self: end; }
+.team-grid, .documents-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(14px, 2.3vw, 34px); }
+.team-card, .document-card { min-width: 0; }
+.team-portrait {
+  display: grid; place-items: center; aspect-ratio: 1.17; overflow: clip; isolation: isolate;
+  border: 1px solid #cbd9ee; color: #647bac;
+  background: radial-gradient(ellipse at 50% 48%, #f5f8ff 0, #e1ebfa 64%, #d7e4f6);
+}
+.team-portrait::before { content: ""; grid-area: 1 / 1; width: 53%; aspect-ratio: 1; border: 1px solid #adc1e3; border-radius: 50%; }
+.team-portrait .icon { grid-area: 1 / 1; width: 27%; height: auto; stroke-width: .8; }
+.team-portrait img { z-index: 1; grid-area: 1 / 1; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: center 37%; }
+.team-meta, .document-meta { padding: clamp(10px, 1.7vw, 22px) 2px 6px; overflow-wrap: anywhere; }
+.team-meta h3, .document-meta h3 { font-weight: 800; font-size: clamp(1.09rem, 2.15vw, 1.9rem); line-height: 1.17; letter-spacing: -.055em; }
+.team-role, .document-meta p { color: #486082; margin-top: 6px; line-height: 1.45; }
+.team-description { margin-top: 8px; color: var(--text); font-size: .95rem; }
+.document-cover {
+  display: grid; place-items: center; position: relative; overflow: clip; aspect-ratio: 1.16;
+  border: 1px solid #c6d6ef; background: linear-gradient(147deg,#dce8f9,#eef4ff 76%);
+}
+.document-sheet {
+  position: relative; display: grid; width: 56%; min-width: 136px; aspect-ratio: .79;
+  align-content: center; justify-items: center; gap: 11px; padding: 10px 11px; border: 1px solid #b9c9e6;
+  background: #fbfcff; color: #455f8a; transform: rotate(-4deg); box-shadow: 8px 11px 27px #2b48772b; text-align: center;
+}
+.document-card:nth-child(3n+2) .document-sheet { transform: rotate(0deg); }
+.document-card:nth-child(3n+3) .document-sheet { transform: rotate(4deg); }
+.document-sheet::before { content: ""; position: absolute; inset: 9px; border: 1px solid #e0e8f3; pointer-events: none; }
+.document-sheet .icon { width: 32px; height: 32px; stroke-width: 1.2; color: #4b69a5; }
+.document-sheet span { color: #415a82; font-size: clamp(.78rem, 1.27vw, 1rem); line-height: 1.31; }
+.document-meta .button { margin-top: 13px; min-height: 44px; }
+.clinic-empty { grid-column: 1 / -1; display: flex; align-items: center; gap: 9px; padding: 22px; color: #3b5277; border: 1px solid var(--line); }
+.location-grid { display: grid; grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr); align-items: center; gap: clamp(23px, 5vw, 74px); }
+.location-copy h2 { overflow-wrap: anywhere; }
+.location-copy p { margin-top: 13px; color: #476084; white-space: pre-line; overflow-wrap: anywhere; }
+.location-copy .location-address { color: var(--ink); margin-top: 25px; font-size: clamp(1.2rem,2.4vw,2rem); line-height: 1.34; letter-spacing: -.033em; }
+#location-phone { display: block; width: fit-content; margin-top: 10px; color: var(--blue); text-underline-offset: 3px; }
+#location-link { margin-top: 21px; }
+.map-stage { position: relative; width: 100%; min-width: 0; min-height: 280px; aspect-ratio: 1.47; overflow: clip; isolation: isolate; border: 1px solid #c5d4eb; background: #e1e9f4; }
+.map-illustration, .map-frame { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.map-pin { position: absolute; top: 49%; left: 50%; translate: -50% -50%; display: grid; width: 50px; height: 50px; place-items: center; border-radius: 50%; background: #174bd8; box-shadow: 0 0 0 9px #8daaf864; color: white; }
+.map-pin .icon { width: 26px; height: 26px; }
+.map-caption { position: absolute; bottom: 12px; left: 12px; padding: 5px 9px; background: #f4f8ff; color: #344a70; font-size: .85rem; }
+#map-load { position: absolute; bottom: 13px; right: 13px; min-height: 44px; }
+@media (max-width: 900px) { .site-nav { gap: 11px; } .site-nav a { font-size: .88rem; } .location-grid { grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); } }
+@media (max-width: 800px) { .site-nav { gap: 0; } }
+@media (max-width: 620px) {
+  .clinic-heading, .location-grid { grid-template-columns: minmax(0, 1fr); gap: 13px; }
+  .clinic-heading > p { justify-self: start; }
+  .team-grid, .documents-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px 10px; }
+  .map-stage { min-height: 230px; }
+  .location-copy .location-address { margin-top: 14px; }
+}
+@media (max-width: 380px) {
+  .document-sheet { min-width: 112px; }
+  .document-sheet::before { inset: 6px; }
+  .document-sheet .icon { width: 23px; height: 23px; }
+  .team-role, .document-meta p { font-size: .9rem; }
+}

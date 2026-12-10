@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10182e">
+  <meta name="description" content="Демо сайта стоматологии. Посмотрите услуги с ценами, разделы клиники и попробуйте запись с телефона.">
+  <meta name="robots" content="noindex">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="Форма · демо сайта стоматологии">
+  <meta property="og:description" content="Услуги с ценами, разделы клиники и запись с телефона. Откройте интерактивный макет.">
+  <meta property="og:url" content="https://prahoff.github.io/forma-dental-demo/">
+  <meta property="og:image" content="https://prahoff.github.io/forma-dental-demo/assets/share-forma.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Обложка сайта «Форма» со стоматологическими инструментами на синем фоне">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://prahoff.github.io/forma-dental-demo/">
+  <title>Форма — демо сайта стоматологии</title>
+  <link rel="icon" href="assets/atlas/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/manrope-800.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="forma.css">
+  <link rel="stylesheet" href="aura.css">
+  <link rel="stylesheet" href="clinic.css">
+  <script src="aura.js" defer></script>
+  <script src="api-base.js" defer></script>
+  <script src="live-sync.js" defer></script>
+  <script src="clinic.js?v=live2" defer></script>
+  <script src="demo-data.js" defer></script>
+  <script src="atlas.js?v=live2" defer></script>
+</head>
+<body id="top">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mark" viewBox="0 0 28 28"><path fill="currentColor" d="M2 2h24v5.5H2zm0 9.2h19.2v5.5H2zm0 9.3h10.8V26H2z"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="previous" viewBox="0 0 24 24"><path d="m14.5 6-6 6 6 6"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9.5 6 6 6-6 6"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M9 6v12m6-12v12"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="m9 6 9 6-9 6z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M4 9h16M4 15h16"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M6 3h7l5 5v13H6zM13 3v6h5M9 13h6m-6 4h6"/></symbol>
+    <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.3"/><path d="M4.6 20v-1a6.6 6.6 0 0 1 6.6-6.6h1.6a6.6 6.6 0 0 1 6.6 6.6v1"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="site-header">
+    <div class="frame header-row">
+      <a class="wordmark" href="#top" aria-label="Форма, на главную"><svg aria-hidden="true"><use href="#mark"/></svg><span>форма</span></a>
+      <button id="menu-toggle" class="round menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Меню">
+        <svg class="icon closed" aria-hidden="true"><use href="#menu"/></svg>
+        <svg class="icon expanded" aria-hidden="true"><use href="#close"/></svg>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Главная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#team">Команда</a>
+        <a href="#documents">Документы</a>
+        <a href="#location">Контакты</a>
+        <a href="#questions">FAQ</a>
+      </nav>
+      <a class="button button-line header-book" href="#booking" data-book>Записаться</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="aura-hero" id="hero" aria-labelledby="hero-title">
+      <div class="aura-stage">
+        <div class="aura-scene" aria-hidden="true">
+          <div class="aura-backdrop">
+            <div class="aura-core"></div>
+            <div class="aura-wave wave-a"></div>
+            <div class="aura-wave wave-b"></div>
+            <div class="aura-wave wave-c"></div>
+            <div class="aura-ground"></div>
+          </div>
+          <div class="aura-tools">
+            <div class="instrument instrument-probe"><picture>
+              <source type="image/webp" media="(max-width: 620px)" srcset="assets/tools/probe-mobile.webp">
+              <img src="assets/tools/probe.webp" alt="" decoding="async" width="145" height="900">
+            </picture></div>
+            <div class="instrument instrument-forceps"><picture>
+              <source type="image/webp" media="(max-width: 620px)" srcset="assets/tools/forceps-mobile.webp">
+              <img src="assets/tools/forceps.webp" alt="" decoding="async" width="180" height="900">
+            </picture></div>
+            <div class="instrument instrument-mirror"><picture>
+              <source type="image/webp" media="(max-width: 620px)" srcset="assets/tools/mirror-mobile.webp">
+              <img src="assets/tools/mirror.webp" alt="" decoding="async" width="216" height="900" fetchpriority="high">
+            </picture></div>
+            <div class="instrument instrument-aligner"><picture>
+              <source type="image/webp" media="(max-width: 620px)" srcset="assets/tools/aligner-mobile.webp">
+              <img src="assets/tools/aligner.webp" alt="" decoding="async" width="760" height="844">
+            </picture></div>
+            <div class="instrument instrument-tray"><picture>
+              <source type="image/webp" media="(max-width: 620px)" srcset="assets/tools/tray-mobile.webp">
+              <img src="assets/tools/tray.webp" alt="" decoding="async" width="716" height="900" fetchpriority="high">
+            </picture></div>
+          </div>
+        </div>
+        <div class="frame aura-inner">
+          <div class="aura-heading">
+            <p>Демо сайта стоматологии</p>
+            <h1 id="hero-title" class="aura-title">ФОРМА<span aria-hidden="true">.</span></h1>
+          </div>
+          <div class="aura-bottom">
+            <span class="aura-progress" aria-hidden="true"><span></span></span>
+            <button type="button" class="aura-next motion-toggle" aria-label="Парение инструментов" aria-pressed="true" hidden>
+              <svg class="icon pause-icon" aria-hidden="true"><use href="#pause"/></svg>
+              <svg class="icon play-icon" aria-hidden="true"><use href="#play"/></svg>
+            </button>
+            <a class="aura-next" href="#services" aria-label="К услугам"><svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="frame">
+        <header class="section-head" data-reveal>
+          <h2 id="services-title"><span data-copy="servicesTitle">Услуги</span><span>.</span></h2>
+          <p id="prices-note" data-copy="priceNote">Цены для примера</p>
+        </header>
+
+        <div class="specimen-layout" aria-describedby="prices-note" data-reveal>
+          <div class="specimen-selector" aria-label="Выберите направление" role="group">
+            <button class="specimen-row" type="button" data-specimen="diagnostics" aria-pressed="true"><span>01</span><strong>Диагностика</strong><i aria-hidden="true"></i></button>
+            <button class="specimen-row" type="button" data-specimen="therapy" aria-pressed="false"><span>02</span><strong>Лечение зубов</strong><i aria-hidden="true"></i></button>
+            <button class="specimen-row" type="button" data-specimen="hygiene" aria-pressed="false"><span>03</span><strong>Профгигиена</strong><i aria-hidden="true"></i></button>
+            <button class="specimen-row" type="button" data-specimen="orthodontics" aria-pressed="false"><span>04</span><strong>Ортодонтия</strong><i aria-hidden="true"></i></button>
+            <button class="specimen-row" type="button" data-specimen="implants" aria-pressed="false"><span>05</span><strong>Имплантация</strong><i aria-hidden="true"></i></button>
+            <button class="specimen-row" type="button" data-specimen="prosthetics" aria-pressed="false"><span>06</span><strong>Протезирование</strong><i aria-hidden="true"></i></button>
+          </div>
+          <div class="specimen" id="specimen-view" data-specimen-key="diagnostics">
+            <div class="specimen-art">
+              <span class="specimen-reticle" aria-hidden="true"></span>
+              <span class="specimen-frame frame-nw" aria-hidden="true"></span>
+              <span class="specimen-frame frame-se" aria-hidden="true"></span>
+              <img id="specimen-image" src="assets/atlas/diagnostics.webp" width="680" height="680" loading="lazy" decoding="async" alt="">
+              <div class="specimen-controls" aria-label="Листать услуги" role="group" hidden>
+                <button class="round" type="button" data-specimen-prev aria-label="Предыдущая услуга"><svg class="icon" aria-hidden="true"><use href="#previous"/></svg></button>
+                <span class="specimen-index" aria-hidden="true"><b id="specimen-index">01</b> / <span id="specimen-total">06</span></span>
+                <button class="round" type="button" data-specimen-next aria-label="Следующая услуга"><svg class="icon" aria-hidden="true"><use href="#next"/></svg></button>
+              </div>
+            </div>
+            <div class="specimen-info">
+              <div aria-live="polite">
+                <h3 id="specimen-title">Диагностика</h3>
+                <p id="specimen-copy">Осматриваем зубы и дёсны, обсуждаем ваши вопросы и объясняем, какие обследования могут понадобиться.</p>
+              </div>
+              <div class="specimen-action">
+                <div class="specimen-fee" aria-live="polite"><p id="specimen-price">от 2 000 ₽</p><p id="specimen-price-for">Первичный осмотр</p></div>
+                <a class="button button-blue" id="specimen-book" href="#booking" data-book="diagnostics">Записаться</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit" aria-labelledby="visit-title">
+      <div class="frame">
+        <header class="section-head" data-reveal>
+          <h2 id="visit-title">Первый<br> <em>визит.</em></h2>
+          <p data-copy="visitDescription">Расскажите, что вас беспокоит и чего вы хотите от лечения. Врач объяснит варианты, а решение вы примете вместе.</p>
+        </header>
+        <ol class="visit-steps">
+          <li data-step data-reveal><span aria-hidden="true">01</span><div><h3>Разговор</h3><p>Расскажите, что привело вас на приём и чего вы ждёте от лечения.</p></div></li>
+          <li data-step data-reveal><span aria-hidden="true">02</span><div><h3>Осмотр</h3><p>Проверим состояние зубов и дёсен, объясним, нужны ли снимки.</p></div></li>
+          <li data-step data-reveal><span aria-hidden="true">03</span><div><h3>План</h3><p>Обсудим варианты лечения, порядок визитов и предварительную стоимость.</p></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="clinic-team section" id="team" aria-labelledby="team-title">
+      <div class="frame">
+        <header class="section-head clinic-heading" data-reveal>
+          <h2 id="team-title">Команда<span>.</span></h2>
+          <p id="team-intro">Здесь можно будет познакомиться со специалистами клиники.</p>
+        </header>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <section class="clinic-documents section" id="documents" aria-labelledby="documents-title">
+      <div class="frame">
+        <header class="section-head clinic-heading" data-reveal>
+          <h2 id="documents-title">Документы<span>.</span></h2>
+          <p id="documents-intro">Лицензии, реквизиты и другие документы клиники.</p>
+        </header>
+        <div class="documents-grid" id="documents-grid"></div>
+      </div>
+    </section>
+
+    <section class="clinic-location section" id="location" aria-labelledby="location-title">
+      <div class="frame location-grid">
+        <div class="location-copy" data-reveal>
+          <h2 id="location-title">Как добраться<span>.</span></h2>
+          <p class="location-address" id="location-address">Здесь будет адрес клиники</p>
+          <p id="location-hours" hidden></p>
+          <a id="location-phone" hidden></a>
+          <p id="location-directions" hidden></p>
+          <a class="button button-line" id="location-link" target="_blank" rel="noopener noreferrer" hidden>Открыть в картах</a>
+        </div>
+        <div class="map-stage" id="map-stage">
+          <svg class="map-illustration" aria-hidden="true" viewBox="0 0 720 470" preserveAspectRatio="xMidYMid slice">
+            <path fill="#e1e9f4" d="M0 0h720v470H0z"/>
+            <path fill="#cad9ed" d="m0 325 112-66 81 20 74 105-19 86H0zM504 0l82 105 134-25V0z"/>
+            <g fill="#d2dfef" stroke="#f6f9ff" stroke-width="4">
+              <path d="m23 32 118-10 73 66-49 61-142-12zM249 15l122 12 28 71-55 54-126-50zM466 24l80 95-59 92-93-35 42-91zM590 156l141-26v85l-93 56-94-41zM32 182l118 8 45 39-66 30L15 236zM284 262l112-75 63 65-19 93-97 52zM546 306l106-56 79 50v170H600l-69-81zM266 418l65-27 90 23 67 56H266z"/>
+            </g>
+            <g fill="none" stroke="#f9fbff" stroke-linecap="round">
+              <path stroke-width="18" d="M-50 180 171 170l188 71 187 35 230-65M417-40 412 114 347 220 272 341l-37 160"/>
+              <path stroke-width="11" d="M141-20 177 89 286 146l74 26 180 65 96 107 110 12M499 460l-51-53-113-26-119-54L-10 441M680-10l-45 115-93 41-24 113-44 115 31 116"/>
+            </g>
+            <path fill="none" stroke="#5279dc" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 7" d="m228 342 52-28 33-50 42-30"/>
+          </svg>
+          <span class="map-pin" aria-hidden="true"><svg class="icon"><use href="#pin"/></svg></span>
+          <p class="map-caption" id="map-caption">Схема-заглушка</p>
+          <button class="button button-blue" type="button" id="map-load" hidden>Показать карту</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking section" id="booking" aria-labelledby="booking-title">
+      <div class="frame booking-layout">
+        <div data-reveal>
+          <h2 id="booking-title">Запись<br> <em>на приём.</em></h2>
+          <p class="booking-help" id="booking-help"></p>
+          <p class="booking-help" id="booking-demo-note">Для учебной заявки используйте вымышленное имя и номер +7 000 000-00-01.</p>
+        </div>
+        <form id="booking-form" novalidate aria-describedby="booking-help booking-demo-note" data-reveal>
+          <div class="form-row">
+            <div><label for="patient-name">Ваше имя</label><input id="patient-name" placeholder="Анна" required maxlength="70" autocomplete="off" aria-describedby="name-error"><span id="name-error" class="field-error"></span></div>
+            <div><label for="patient-phone">Телефон</label><input id="patient-phone" type="tel" placeholder="+7 900 123-45-67" required maxlength="28" autocomplete="off" aria-describedby="phone-error"><span id="phone-error" class="field-error"></span></div>
+          </div>
+          <label for="appointment-service">Направление</label>
+          <select id="appointment-service">
+            <option value="consultation">Первичная консультация</option>
+            <option value="diagnostics">Диагностика</option>
+            <option value="therapy">Лечение зубов</option>
+            <option value="hygiene">Профессиональная гигиена</option>
+            <option value="orthodontics">Ортодонтия</option>
+            <option value="implants">Имплантация</option>
+            <option value="prosthetics">Протезирование</option>
+          </select>
+          <label class="booking-consent"><input id="booking-consent" type="checkbox" required aria-describedby="consent-error"><span data-copy="consentLabel">Я использую вымышленные данные</span></label>
+          <a class="booking-policy" id="booking-policy" hidden>Политика обработки данных</a>
+          <span class="field-error" id="consent-error"></span>
+          <div class="demo-form-actions">
+            <button class="button button-blue" type="submit" disabled>Отправить учебную заявку</button>
+            <button class="demo-fill" type="button" id="demo-fill">Заполнить примером</button>
+          </div>
+          <p id="booking-status" class="booking-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="questions section" id="questions" aria-labelledby="questions-title">
+      <div class="frame questions-layout">
+        <div data-reveal><h2 id="questions-title"><span data-copy="faqTitle">FAQ</span><span>.</span></h2></div>
+        <div class="faq" data-reveal>
+          <details><summary>К кому записаться, если я не знаю, что мне нужно?<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p>Начните с консультации. После осмотра врач предложит варианты лечения или подскажет, к кому обратиться.</p></details>
+          <details><summary>Что взять на первый приём?<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p>Если у вас есть недавние снимки или выписки, возьмите их с собой. Они помогут врачу понять, что уже проверили и лечили.</p></details>
+          <details><summary>Когда я узнаю стоимость лечения?<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p>Врач назовёт стоимость после осмотра. Если есть несколько вариантов, объяснит, что входит в каждый.</p></details>
+          <details><summary>Можно прийти только на консультацию?<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p>Да. Можно задать вопросы, обсудить план и решить после визита, хотите ли вы начать лечение.</p></details>
+          <details><summary>Как попасть к профильному врачу?<svg class="icon" aria-hidden="true"><use href="#plus"/></svg></summary><p>Выберите нужное направление в каталоге или в форме записи.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="frame">
+      <div class="footer-meta">
+        <div class="footer-contact">
+          <p id="footer-clinic">Стоматология «Форма»</p>
+          <a id="footer-phone" hidden></a>
+          <p id="footer-address" hidden></p>
+          <p id="footer-hours" hidden></p>
+        </div>
+        <nav aria-label="Навигация в подвале"><a href="#services">Услуги</a><a href="#documents">Документы</a><a href="#location">Контакты</a><a href="#booking">Запись</a><a href="#questions">FAQ</a></nav>
+        <a class="footer-top" href="#top">К началу</a>
+      </div>
+      <div class="footer-brand" aria-hidden="true">форма<svg><use href="#mark"/></svg></div>
+    </div>
+  </footer>
+</body>
+</html>
