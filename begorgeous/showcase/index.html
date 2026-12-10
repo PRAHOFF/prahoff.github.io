@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Портфолио БиДжи: реальные экраны сайта на компьютере и телефоне.">
+<title>БИДЖИ. — Обзор макета</title>
+<link rel="stylesheet" href="showcase.css">
+<script src="showcase.js" defer></script>
+</head>
+<body>
+<header class="wrap top">
+  <a class="wordmark" href="../" aria-label="БиДжи — живой макет">БИДЖИ<span>.</span></a>
+  <a class="repo" href="https://github.com/PRAHOFF/begorgeous-portfolio#readme">Кейс на GitHub ↗</a>
+</header>
+<main class="wrap">
+  <div class="intro">
+    <div><p class="eyebrow">ПОРТФОЛИО · КАЛИНИНГРАД</p><h1>Сайт салона красоты<span>.</span></h1>
+    <p class="subtitle">Четыре страницы, два формата. Посмотрите, как макет выглядит на компьютере и телефоне.</p></div>
+    <a class="cta" href="../">Открыть живой макет ↗</a>
+  </div>
+  <section class="gallery" aria-label="Экраны макета" aria-roledescription="карусель" tabindex="0">
+    <div class="controls">
+      <div class="devices" role="group" aria-label="Формат экрана">
+        <button type="button" aria-pressed="true" data-format="desktop"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>ПК</button>
+        <button type="button" aria-pressed="false" data-format="mobile"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 18h2"/></svg>Телефон</button>
+      </div>
+      <div class="arrows" role="group" aria-label="Листать экраны">
+        <button type="button" data-step="-1" aria-label="Предыдущий экран">←</button>
+        <button type="button" data-step="1" aria-label="Следующий экран">→</button>
+      </div>
+    </div>
+    <div class="stage">
+      <img id="shot" src="media/desktop-index.webp" width="1440" height="1020" alt="Главная БиДжи, вид на компьютере" fetchpriority="high" draggable="false">
+    </div>
+    <div class="caption">
+      <div><p class="eyebrow" id="counter">ЭКРАН 01 / 04</p><h2 id="label">Главная</h2><p id="detail">Изумрудные формы с объёмным движением и переход к записи.</p></div>
+      <a id="open" href="../">Открыть страницу ↗</a>
+    </div>
+    <nav class="chapters" aria-label="Выбрать страницу">
+      <button type="button" data-index="0" aria-current="true">01 Главная</button>
+      <button type="button" data-index="1">02 Услуги</button>
+      <button type="button" data-index="2">03 Работы</button>
+      <button type="button" data-index="3">04 Команда</button>
+    </nav>
+    <span class="sr" id="announce" aria-live="polite"></span>
+  </section>
+</main>
+<footer class="wrap footer">Демонстрационный проект. Не официальный сайт салона.</footer>
+</body>
+</html>
