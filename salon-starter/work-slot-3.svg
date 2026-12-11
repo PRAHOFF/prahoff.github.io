@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 819 1024" fill="none">
+ <defs><linearGradient id="t" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#395858"/><stop offset="1" stop-color="#86a6a0"/></linearGradient></defs>
+ <rect width="819" height="1024" fill="url(#t)"/><circle cx="441" cy="340" r="290" stroke="#fff2de" opacity=".21"/><circle cx="441" cy="340" r="253" stroke="#fff2de" opacity=".17"/>
+ <path d="M-25 878C161 378 538 772 865 335" stroke="#fff2de" opacity=".10" stroke-width="63"/><path d="M-25 878C161 378 538 772 865 335" stroke="#fff2de" opacity=".34" stroke-width="2"/>
+ <rect x="64" y="70" width="691" height="884" rx="25" stroke="#fff2de" opacity=".36"/>
+ <g transform="translate(359 399)" stroke="#fff2de" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="94" height="76" rx="12"/><circle cx="72" cy="27" r="7"/><path d="m6 63 25-26 21 22 13-14 29 24"/></g>
+ <g fill="#fff2de" font-family="sans-serif" text-anchor="middle"><text x="409" y="545" font-size="38" font-weight="700">Здесь будет фото</text><text x="409" y="595" font-size="27">Ногтевой сервис</text><text x="409" y="899" font-size="23" letter-spacing="8">КАДР 03</text></g></svg>

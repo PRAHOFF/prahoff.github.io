@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620">
+<rect width="1000" height="620" fill="#e1eadb"/><path d="M0 235C248 144 153-20 435-23H0Z M1020 390c-241 15-270-159-430 63l-72 190h502Z" fill="#c6d9c6"/>
+<path d="M116 0 221 159 174 630M398-20l-20 640M737-10 804 620M860-10 978 392M-35 405l1070-88M-10 99l1010 67M0 547l1000-16" fill="none" stroke="#f4f3e7" stroke-width="12"/>
+<path d="M-18 579C193 432 319 427 502 314S849 110 1010 120M542-20C426 129 421 255 553 450c53 77 103 128 163 177" fill="none" stroke="#fbf8e9" stroke-width="21"/>
+<circle cx="500" cy="306" r="48" fill="#f3f5e9"/><circle cx="500" cy="306" r="41" fill="none" stroke="#648c73"/>
+<path d="M521 299c0 15-21 38-21 38s-21-23-21-38a21 21 0 1 1 42 0Z" fill="#285941"/><circle cx="500" cy="299" r="7" fill="#e6efdd"/>
+<rect x="358" y="369" width="284" height="65" rx="32" fill="#fbf8e9"/><text x="500" y="410" fill="#285941" text-anchor="middle" font-family="sans-serif" font-size="27" font-weight="700">Здесь будет карта</text></svg>

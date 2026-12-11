@@ -1,0 +1,22 @@
+/* Neutral demo furniture. The donor layout, colors, scene and transitions stay intact. */
+.hero-title h1{font-size:clamp(54px,13vw,205px);white-space:nowrap;letter-spacing:-.092em}
+.hero-title{width:min(97%,1500px)}
+button.cta,button.underlink{font-family:inherit;cursor:pointer}
+.visit-info address p{margin-block:8px}
+.visit-map img{object-fit:cover}
+.visit-map figcaption{font-size:.77rem;letter-spacing:.04em}
+.look figcaption span{font-size:.78rem;color:inherit;opacity:.76}
+.team-grid .person img{background:#e2eee2}
+.footer .footer-body address .telephone{display:block;color:inherit;font-size:clamp(1.05rem,2.1vw,1.5rem);font-weight:800}
+.footer .social-icons{display:flex;flex-wrap:wrap;gap:12px clamp(13px,3vw,34px);align-items:flex-start;margin-top:27px}
+.footer .demo-social{display:grid;place-items:center;gap:7px;min-width:56px;padding:8px 0;border:0;background:transparent;color:inherit;cursor:pointer;font:inherit;transition:opacity .2s,transform .2s}
+.footer .demo-social span{font-size:.73rem;font-weight:800;letter-spacing:.015em}
+.footer .demo-social svg{width:29px;height:29px}
+.footer .demo-social:hover{opacity:.79;transform:translateY(-3px)}
+.footer .demo-social:focus-visible{outline:2px solid #fff9e7;outline-offset:3px;border-radius:7px}
+.footer .social-preview-note{font-size:.78rem;opacity:.77;margin:8px 0 0}
+.demo-toast{position:fixed;inset:auto 15px 20px auto;max-width:min(360px,calc(100% - 30px));z-index:90;padding:13px 18px;font:800 .85rem/1.35 Manrope,sans-serif;background:#f4ffef;color:#183f30;border:1px solid #88a48d;border-radius:13px;box-shadow:0 12px 30px #102f3444}
+.demo-toast[hidden]{display:none}
+@media(max-width:760px){.hero-title h1{font-size:clamp(46px,15.2vw,115px)}.footer .social-icons{column-gap:13px}}
+@media(max-width:370px){.hero-title h1{font-size:14.4vw}.footer .social-icons{column-gap:8px}.footer .demo-social{min-width:51px}}
+@media(prefers-reduced-motion:reduce){.footer .demo-social{transition:none}}
