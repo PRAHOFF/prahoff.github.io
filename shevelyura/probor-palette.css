@@ -1,0 +1,45 @@
+/* Only local colors change; geometry, type scale, masks and motion are Probor's. */
+.probor-import{
+  --paper:#fff1e9;--stage:#4a2541;--stage-text:#fff3ec;--ink:#3b2032;
+  --ink-muted:#7c4e67;--blue:#8e436c;--lime:#f5cfdf;--line:#c995a9;
+  --violet:#f4dce4;--white:#fff8ee;--ink-blue:#542743;--cobalt:#93446e;
+  --sky-blue:#df8bb2;--ice-blue:#fff0eb;--booking-green:#743356;--booking-ink:#fff4ec;
+  --gallery-inlet:#efb8c6;--gallery-outlet:#f4dce4;--team-outlet:#ffefe2;
+}
+.probor-import .home-services{
+  background:linear-gradient(180deg,#f9dfd9 0%,#fff0e8 21%,#fae2dc 58%,#f4cfd3 78%,#efbec9 94%,var(--gallery-inlet) 100%);
+}
+.probor-import .service-arc{color:var(--ink-blue)}
+.probor-import .arc-track::before{border-right-color:#a64e79}
+.probor-import .arc-title{color:#754664;text-shadow:0 0 14px #fff5edc7}
+.probor-import .arc-title[aria-selected="true"]{color:#53213e;background:transparent}
+.probor-import .arc-title[aria-selected="true"]::before{color:#b24477}
+.probor-import .arc-title:hover,.probor-import .arc-title:focus-visible{color:#6b1949}
+.probor-import .arc-controls button{border-color:#ad718d;background:transparent;color:var(--ink-blue)}
+.probor-import .arc-controls button:hover{background:#743356;color:#fff4ec;border-color:#743356}
+.probor-import .arc-art::before{background:radial-gradient(ellipse at 50% 51%,#e183ac89 0%,#f5c2cba8 37%,transparent 68%)}
+.probor-import .arc-art img{filter:drop-shadow(8px 14px 14px #8f4d6e33)}
+.probor-import .arc-panel-copy > p{color:#6f3b59}
+.probor-import .arc-price,.probor-import .arc-panel-copy > .arc-price{border-color:#bd859f;color:#5a2948}
+.probor-import .arc-price strong{color:#522342}
+.probor-import :is(.arc-panel-copy,.services-page,.map-actions,.footer,.hero-summary) .cta:hover{background:#8c436a;color:#fff4ec;border-color:#8c436a}
+.probor-import .section-orbit{
+  background:linear-gradient(180deg,
+    var(--gallery-inlet) 0%,#e4a5bc calc(var(--gutter-join) * .17),
+    #d48eae calc(var(--gutter-join) * .32),#b67197 calc(var(--gutter-join) * .48),
+    #94567d calc(var(--gutter-join) * .64),#6c3a5e calc(var(--gutter-join) * .8),
+    #44243d var(--gutter-join),#522a48 42%,#773d63 66%,
+    #ae6d90 calc(100% - var(--gutter-join)),#cb8caa calc(100% - var(--gutter-join) * .69),
+    #dfa7c0 calc(100% - var(--gutter-join) * .42),#edc3d6 calc(100% - var(--gutter-join) * .18),
+    var(--gallery-outlet) 100%);
+}
+.probor-import .section-orbit h2 span{color:#f3c1d9}
+.probor-import .orbit[data-ready] .look-open{border-color:#efb6d59c;background:#dab0c4}
+.probor-import .orbit[data-ready] .look[data-offset="0"] .look-open{border-color:#fff1ef}
+.probor-import .look-open{background:#efd2dc}
+.probor-import .look-arrow{color:#5d3150;background:#fff0ed}
+.probor-import .orbit-controls button{background:#522e49;color:#fff1ea;border-color:#d7adca}
+.probor-import .orbit-controls button:hover{background:#f5cfdf;border-color:#f5cfdf;color:#3b2032}
+.probor-import .orbit-controls p span{color:#ffebed}
+.probor-import .orbit[data-ready] .orbit-stage::after{background:radial-gradient(ellipse at 50% 110%,#f4bfd27a 0%,#c47aab22 47%,transparent 74%)}
+.probor-import .lightbox::backdrop{background:#331b309a}

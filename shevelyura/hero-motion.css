@@ -1,0 +1,46 @@
+/* The doorway from the pink pavilion to the existing price menu. */
+.motion-ready .route{height:220svh;min-height:1100px}
+.stage-next{background:#f9dfd9}
+.stage-next .bridge-picture{inset:-1%;transform:scale(var(--next-s)) translateX(var(--next-x))}
+.stage-next .bridge-picture img{object-position:center 55%}
+.stage-next::after{
+  z-index:1;display:block;
+  background:linear-gradient(180deg,#ffdfce72,transparent 25%,transparent 65%,#f9dfd9 100%),
+    linear-gradient(90deg,#ffdad2f5 0%,#ffded3d9 25%,#ffdbca39 56%,transparent 84%);
+}
+.stage-aperture{position:absolute;inset:0;background:linear-gradient(114deg,#fff1dd80,transparent 37%);opacity:calc(1 - var(--bridge));pointer-events:none}
+.stage-hero{z-index:3}
+.bridge-title{
+  position:absolute;z-index:2;left:8%;top:48%;max-width:84%;
+  transform:translateY(calc(-47% + 50px * (1 - var(--bridge))));
+  opacity:var(--bridge);color:#54283d;
+}
+.bridge-title p{display:flex;align-items:center;gap:12px;margin-bottom:16px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.16em}
+.bridge-title p span{border-bottom:1px solid currentColor;padding-bottom:3px}
+.bridge-title strong{display:block;font-size:clamp(54px,8.5vw,142px);line-height:.91;letter-spacing:-.08em}
+.bridge-title svg{display:block;margin-top:24px}
+@keyframes hero-arrive{from{scale:1.04}to{scale:1}}
+@keyframes hero-word-arrive{from{translate:0 12px;scale:.96}to{translate:0 0;scale:1}}
+@keyframes hero-intro-arrive{from{translate:0 9px;opacity:.72}to{translate:0 0;opacity:1}}
+.route[data-arrive] .stage-hero{animation:hero-arrive 1.8s cubic-bezier(.16,.72,.24,1) both}
+.route[data-arrive] .generated-word{animation:hero-word-arrive 1.7s cubic-bezier(.18,.7,.25,1) both}
+.route[data-arrive] .intro>p,.route[data-arrive] .intro>div{animation:hero-intro-arrive 1.55s cubic-bezier(.18,.7,.25,1) both}
+@media(max-width:640px){
+  .motion-ready .route{height:198svh;min-height:925px}
+  .stage-next .bridge-picture img{object-position:58% center}
+  .stage-next::after{background:linear-gradient(180deg,#ffddd1f5 0%,#ffdfd2c7 26%,#ffded346 49%,transparent 61%,#f9dfd9 100%)}
+  .bridge-title{left:6.5%;top:24%;max-width:88%;transform:translateY(calc(25px * (1 - var(--bridge))))}
+  .bridge-title strong{font-size:clamp(47px,12vw,76px)}
+  .bridge-title p{margin-bottom:12px;font-size:10px}
+  .bridge-title svg{margin-top:16px;width:21px;height:24px}
+}
+@media(max-height:600px) and (orientation:landscape){
+ .motion-ready .sticky{min-height:0}
+ .motion-ready .route{height:235svh;min-height:0}
+ .bridge-title strong{font-size:clamp(46px,15svh,90px)}
+}
+@media(prefers-reduced-motion:reduce){
+  .motion-ready .route{height:auto;min-height:0}
+  .stage-next{display:none}
+  .route[data-arrive] :is(.stage-hero,.generated-word,.intro>p,.intro>div){animation:none}
+}
