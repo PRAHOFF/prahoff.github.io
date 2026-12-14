@@ -25,6 +25,10 @@ body{background:var(--canvas);color:var(--ink)}.top,.project-info{border-color:v
 .theme-toggle{display:inline-flex;align-items:center;gap:8px;min-height:44px;background:var(--canvas);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:0 12px;font:600 14px/1 system-ui,sans-serif;cursor:pointer;white-space:nowrap}
 .theme-toggle[hidden],.theme-toggle [hidden]{display:none}
 .theme-toggle svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+.pair-fotkai .monitor{background:#12161b;border:clamp(3px,.65vw,9px) solid #222831;border-radius:clamp(6px,1vw,13px)}
+.pair-fotkai .monitor-stand{position:relative;margin:0 auto;width:8%;height:clamp(7px,1.6vw,22px);background:linear-gradient(90deg,#666c72,#a3a8ad,#686d74)}
+.pair-fotkai .monitor-stand::after{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:320%;height:23%;min-height:2px;border-radius:3px;background:#8a9096}
+.pair-fotkai .phone{background:#12161b;border-color:#222831}
 </style></head>
 <body><header class="top wrap"><span class="brand">PRAHOFF</span><button type="button" class="theme-toggle" id="theme-toggle" hidden>
 <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
@@ -58,6 +62,14 @@ body{background:var(--canvas);color:var(--ink)}.top,.project-info{border-color:v
 <figure><figcaption>Телефон</figcaption><a class="screen phone" href="./shevelyura-mobile.webp" aria-label="Шевелюра: увеличить скриншот для телефона"><img src="./shevelyura-mobile.webp" alt="Главная страница проекта «Шевелюра» на телефоне" width="390" height="844" loading="lazy"></a></figure>
 </div>
 <div class="project-info"><div><p class="eyebrow">Салон красоты</p><h2 id="name-4">Шевелюра</h2><p>Розовая палитра, объёмная типографика и галерея работ.</p></div><a class="button" aria-label="Открыть макет «Шевелюра»" href="../shevelyura/">Открыть макет <span aria-hidden="true">↗</span></a></div>
+</article>
+
+<article class="project" id="fotkai-detka" aria-labelledby="name-5">
+<div class="pair pair-fotkai">
+<figure><figcaption>Компьютер</figcaption><a class="screen monitor" href="./fotkai-detka-desktop.webp" aria-label="Фоткай Детка: увеличить скриншот для компьютера"><img src="./fotkai-detka-desktop.webp" alt="Главная страница «Фоткай Детка» на компьютере" width="1330" height="875" loading="lazy" decoding="async"></a><div class="monitor-stand" aria-hidden="true"></div></figure>
+<figure><figcaption>Телефон</figcaption><a class="screen phone" href="./fotkai-detka-mobile.webp" aria-label="Фоткай Детка: увеличить скриншот для телефона"><img src="./fotkai-detka-mobile.webp" alt="Главная страница «Фоткай Детка» на телефоне" width="375" height="844" loading="lazy" decoding="async"></a></figure>
+</div>
+<div class="project-info"><div><p class="eyebrow">Фотостудия</p><h2 id="name-5">Фоткай Детка</h2><p>Сайт студии автопортрета: живая галерея, выбор времени съёмки и онлайн-запись.</p></div><a class="button" aria-label="Открыть макет «Фоткай Детка»" href="../fotkai-detka/">Открыть макет <span aria-hidden="true">↗</span></a></div>
 </article>
 </main>
 <footer class="wrap footer"><span>PRAHOFF</span><span>Дизайн-концепты, не официальные сайты компаний</span></footer><script>(()=>{const root=document.documentElement,btn=document.getElementById('theme-toggle'),meta=document.querySelector('meta[name="theme-color"]');const apply=(dark)=>{root.dataset.theme=dark?'dark':'light';meta.content=dark?'#101010':'#ffffff';btn.querySelector('.moon').toggleAttribute('hidden',dark);btn.querySelector('.sun').toggleAttribute('hidden',!dark);btn.querySelector('span').textContent=dark?'Светлая тема':'Тёмная тема';};apply(root.dataset.theme==='dark');btn.hidden=false;btn.addEventListener('click',()=>{const dark=root.dataset.theme!=='dark';apply(dark);try{localStorage.setItem('prahoff-portfolio-theme',root.dataset.theme);}catch{}});})();</script></body></html>
