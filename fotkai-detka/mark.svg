@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+<title id="title">Фоткай Детка — фирменный знак</title><desc id="desc">Минималистичный знак камеры: круг объектива, точка и две угловые рамки.</desc>
+<g fill="none" stroke="#78101C" stroke-width="8" stroke-linecap="butt" stroke-linejoin="miter">
+  <circle cx="66" cy="66" r="25"/>
+  <path d="M78 17 H112 V51"/>
+  <path d="M50 111 H16 V77"/>
+</g>
+<circle cx="24" cy="25" r="8" fill="#78101C"/>
+</svg>
