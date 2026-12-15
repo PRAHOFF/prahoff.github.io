@@ -1,5 +1,10 @@
 # Фоткай Детка
 
-Дизайн-концепт сайта студии автопортрета в Калининграде.
+Два дизайн-концепта сайта студии автопортрета в Калининграде.
 
-[Открыть макет](https://prahoff.github.io/fotkai-detka/) · [Витрина работ](https://prahoff.github.io/portfolio/#fotkai-detka)
+| Вариант | Дизайн | Сайт |
+| --- | --- | --- |
+| **Вариант-1** | Тёмный, с холодным синим светом и объёмными формами | [Открыть на GitHub Pages](https://prahoff.github.io/fotkai-detka/variant-1.html) |
+| **Вариант-2** | Светлый, с чёрно-белыми портретами и фирменным красным | [Открыть на GitHub Pages](https://prahoff.github.io/fotkai-detka/) |
+
+[Оба варианта на витрине, со скриншотами для ПК и телефона](https://prahoff.github.io/portfolio/#fotkai-detka)
