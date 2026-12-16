@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+          <g class="core__spin">
+            <circle cx="300" cy="300" r="236" stroke="rgba(255,255,255,.11)" stroke-dasharray="2 12"/>
+          </g>
+          <circle cx="300" cy="300" r="170" stroke="rgba(255,255,255,.07)"/>
+          <circle cx="300" cy="300" r="286" stroke="#f5a03c" stroke-opacity="0.16"/>
+          <path d="M300 14v74M300 512v74M14 300h74M512 300h74" stroke="rgba(255,255,255,.14)"/>
+          <path d="M300 130v340M130 300h340" stroke="rgba(255,255,255,.05)"/>
+          <circle cx="300" cy="300" r="3.5" fill="#f5a03c"/>
+          <circle cx="300" cy="300" r="12" stroke="#f5a03c" stroke-opacity="0.5"/>
+          <circle cx="300" cy="64" r="2" fill="#f5a03c" fill-opacity="0.9"/>
+          <circle cx="536" cy="300" r="2" fill="#f5a03c" fill-opacity="0.55"/>
+        </svg>

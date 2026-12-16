@@ -1,0 +1,48 @@
+<!doctype html><html data-mode="matte" lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Давайте обсудим ваш проект — Technotronika · локальный макет</title><link rel="icon" href="/technotronika/brand/favicon.svg"><link rel="stylesheet" href="/technotronika/brand/fonts.css"><link rel="stylesheet" href="/technotronika/frame.css"><script type="module" src="/technotronika/frame.js"></script><script type="module" src="/technotronika/lib/form.js"></script></head><body>
+ <div id="intro" aria-hidden="true"><b><img src="/technotronika/brand/logo.svg" alt=""></b><output>0%</output></div><canvas aria-hidden="true"></canvas><header><nav><a href="/technotronika/design/matte/ru/raboty" >Работы</a><a href="/technotronika/design/matte/ru/dlya-biznesa" >Для бизнеса</a><a href="/technotronika/design/matte/ru/tseny" >Цены</a></nav><a href="/technotronika/design/matte/ru" class="word"><picture><source media="(max-width:900px)" srcset="/technotronika/brand/mobile.svg"><img src="/technotronika/brand/logo.svg" alt="Technotronika"></picture></a><div class="right"><a class="btn primary" href="/technotronika/design/matte/ru/kontakty">Связаться</a></div><button class="round burger" aria-expanded="false" aria-label="Меню">☰</button></header>
+ <dialog id="menu"><button class="round" autofocus data-close aria-label="Закрыть меню">×</button><nav><a href="/technotronika/design/matte/ru">Главная</a><a href="/technotronika/design/matte/ru/raboty" >Работы</a><a href="/technotronika/design/matte/ru/dlya-biznesa" >Для бизнеса</a><a href="/technotronika/design/matte/ru/tseny" >Цены</a></nav><a class="btn primary" href="/technotronika/design/matte/ru/kontakty">Связаться</a></dialog>
+ <main><section class="wrap heading"><h1>Давайте обсудим ваш проект</h1><p>Расскажите о задаче и оставьте контакт для обсуждения проекта.</p></section><section class="wrap section contact-grid inner-top">
+    <div><p class="eyebrow">Контакты</p><h2>Оставить заявку</h2>
+      <p class="intro">Выберите тему и расскажите, как ваша команда работает с клиентами.</p>
+      <p class="local-note"><svg width="20" height="20" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="12" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"/></svg><span>Тестовый режим. Данные никуда не отправляются. Используйте вымышленные контакты.</span></p>
+
+    </div>
+    <div class="form-panel">
+      <form id="lead" novalidate method="post">
+        <p class="required"><span>*</span> Обязательные поля</p>
+        <fieldset disabled><div class="field field-name">
+    <label for="name">Имя <span>*</span></label>
+    <input id="name" name="name" aria-describedby="name-error" autocomplete="name" required type="text" placeholder="Как к вам обращаться?">
+    <p class="error" id="name-error" aria-live="polite"></p>
+  </div><div class="field field-email">
+    <label for="email">Электронная почта <span>*</span></label>
+    <input id="email" name="email" aria-describedby="email-error" autocomplete="email" required type="email" placeholder="name@example.com">
+    <p class="error" id="email-error" aria-live="polite"></p>
+  </div><div class="field field-phone">
+    <label for="phone">Телефон</label>
+    <input id="phone" name="phone" aria-describedby="phone-error" autocomplete="tel"  type="tel" placeholder="+7 (___) ___-__-__">
+    <p class="error" id="phone-error" aria-live="polite"></p>
+  </div><div class="field field-topic">
+    <label for="topic">Тема обращения</label>
+    <select id="topic" name="topic" aria-describedby="topic-error" autocomplete="off" ><option value="general">Общий вопрос</option><option value="requests">Управление заявками</option><option value="price">Расчёт стоимости</option><option value="setup">Подключение CRM</option></select>
+    <p class="error" id="topic-error" aria-live="polite"></p>
+  </div><div class="field field-message">
+    <label for="message">Комментарий</label>
+    <textarea id="message" name="message" aria-describedby="message-error" autocomplete="off"  rows="3" placeholder="Чем занимается команда и как вы обрабатываете заявки?"></textarea>
+    <p class="error" id="message-error" aria-live="polite"></p>
+  </div></fieldset>
+        <p class="error" role="alert" id="failure"></p>
+        <button class="btn primary" disabled type="submit">Отправить заявку <svg width="18" height="18" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button>
+        <span class="sr" role="status"></span>
+        <noscript>Включите JavaScript для локальной проверки.</noscript>
+      </form>
+      <section id="success" hidden tabindex="-1" aria-labelledby="confirmation">
+        <svg width="44" height="44" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m4 12 5 5L20 6"/></svg><h2 id="confirmation">Тестовая заявка. Данные не отправлены</h2>
+        <p>Поля прошли проверку. Форма очищена.</p>
+        <button class="btn secondary">Заполнить ещё раз</button>
+      </section>
+    </div>
+  </section><section class="wrap section split ruled" id="faq" tabindex="-1">
+    <h2>Частые вопросы</h2>
+    <div class="answers"><details><summary>Что указать для расчёта стоимости?<svg width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/></svg></summary><p>Укажите число сотрудников и опишите, как они принимают заявки. Отдельно перечислите задачи по переносу данных и обучению.</p></details><details><summary>Кто получит мою заявку?<svg width="22" height="22" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18M12 3v18"/></svg></summary><p>Сейчас форма работает в тестовом режиме. Она проверяет поля в браузере и показывает результат. Заявка никуда не отправляется.</p></details></div>
+  </section></main><footer class="wrap"><div class="versions"><a href="/technotronika/design/reference">Reference</a> · <a href="/technotronika/design/matte">Matte</a> · <button id="choices">Файлы cookie</button></div><h2>Расскажите о вашем проекте</h2><p class="mail"><a href="mailto:hello@technotronika.com">hello@technotronika.com ↗</a></p><a class="btn primary" href="/technotronika/design/matte/ru/kontakty">Отправить сообщение <span>↗</span></a><nav><a href="/technotronika/design/matte/ru/raboty" >Работы</a><a href="/technotronika/design/matte/ru/dlya-biznesa" >Для бизнеса</a><a href="/technotronika/design/matte/ru/tseny" >Цены</a><a href="/technotronika/design/matte/ru/kontakty">Контакты</a></nav><a href="/technotronika/design/matte/ru" class="word"><picture><source media="(max-width:900px)" srcset="/technotronika/brand/mobile.svg"><img src="/technotronika/brand/logo.svg" alt="Technotronika"></picture></a><p>Локальный макет Technotronika · тестовые данные · без отправки заявок</p></footer><aside id="privacy" hidden><strong>Файлы cookie</strong><p>В этой локальной версии браузер запоминает выбор для демо. Данные остаются на вашем компьютере и доступны после перезапуска. Аналитика и отправка заявок на внешние серверы отключены.</p><div><button class="btn primary">Принять все</button><button class="btn secondary">Только необходимые</button><button class="settings" aria-expanded="false">Настройки</button></div><p hidden id="explain">Сохраняется только выбранный вариант. Оба режима работают локально, без аналитики. Выбор можно изменить внизу страницы.</p></aside></body></html>

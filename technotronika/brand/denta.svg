@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="pshot__art" viewBox="0 0 560 300" fill="none" aria-hidden="true">
+                  <rect x="0.5" y="0.5" width="559" height="299" stroke="rgba(255,255,255,.09)"/>
+                  <rect x="24" y="24" width="84" height="8" rx="4" fill="rgba(255,255,255,.3)"/>
+                  <circle cx="522" cy="28" r="4" fill="#f5a03c"/>
+                  <path d="M24 54h512" stroke="rgba(255,255,255,.08)"/>
+                  <rect x="24" y="74" width="120" height="40" rx="6" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.08)"/>
+                  <rect x="36" y="86" width="42" height="6" rx="3" fill="rgba(255,255,255,.22)"/>
+                  <rect x="36" y="98" width="66" height="6" rx="3" fill="rgba(255,255,255,.1)"/>
+                  <rect x="154" y="74" width="120" height="40" rx="6" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.08)"/>
+                  <rect x="166" y="86" width="42" height="6" rx="3" fill="rgba(255,255,255,.22)"/>
+                  <rect x="166" y="98" width="58" height="6" rx="3" fill="rgba(255,255,255,.1)"/>
+                  <rect x="284" y="74" width="120" height="40" rx="6" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.08)"/>
+                  <rect x="296" y="86" width="42" height="6" rx="3" fill="rgba(255,255,255,.22)"/>
+                  <rect x="296" y="98" width="66" height="6" rx="3" fill="rgba(255,255,255,.1)"/>
+                  <rect x="414" y="74" width="122" height="132" rx="6" fill="#f5a03c" fill-opacity="0.05" stroke="#f5a03c" stroke-opacity="0.18"/>
+                  <circle cx="475" cy="118" r="22" stroke="#f5a03c" stroke-opacity="0.4" stroke-dasharray="3 5"/>
+                  <circle cx="475" cy="118" r="4" fill="#f5a03c"/>
+                  <path d="M475 132v28" stroke="rgba(255,255,255,.12)"/>
+                  <text x="451" y="178" fill="rgba(255,255,255,.35)" font-family="monospace" font-size="8" letter-spacing="1">LOAD 78%</text>
+                  <g>
+                    <rect x="24" y="132" width="112" height="34" rx="5" fill="#f5a03c" fill-opacity="0.1" stroke="#f5a03c" stroke-opacity="0.3"/>
+                    <rect x="34" y="142" width="50" height="5" rx="2.5" fill="rgba(255,255,255,.4)"/>
+                    <rect x="34" y="152" width="76" height="4" rx="2" fill="rgba(255,255,255,.14)"/>
+                    <rect x="24" y="174" width="112" height="34" rx="5" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.09)"/>
+                    <rect x="34" y="184" width="42" height="5" rx="2.5" fill="rgba(255,255,255,.28)"/>
+                    <rect x="34" y="194" width="64" height="4" rx="2" fill="rgba(255,255,255,.1)"/>
+                    <rect x="24" y="216" width="112" height="60" rx="5" fill="rgba(255,255,255,.02)" stroke="rgba(255,255,255,.07)" stroke-dasharray="3 4"/>
+                    <rect x="144" y="132" width="112" height="76" rx="5" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.09)"/>
+                    <rect x="154" y="142" width="58" height="5" rx="2.5" fill="rgba(255,255,255,.28)"/>
+                    <rect x="154" y="154" width="90" height="4" rx="2" fill="rgba(255,255,255,.1)"/>
+                    <rect x="154" y="164" width="72" height="4" rx="2" fill="rgba(255,255,255,.1)"/>
+                    <rect x="154" y="182" width="42" height="14" rx="7" fill="#f5a03c" fill-opacity="0.14"/>
+                    <rect x="144" y="216" width="112" height="60" rx="5" fill="rgba(255,255,255,.03)" stroke="rgba(255,255,255,.09)"/>
+                    <rect x="154" y="226" width="52" height="5" rx="2.5" fill="rgba(255,255,255,.28)"/>
+                    <rect x="154" y="238" width="80" height="4" rx="2" fill="rgba(255,255,255,.1)"/>
+                    <rect x="154" y="248" width="62" height="4" rx="2" fill="rgba(255,255,255,.1)"/>
+                  </g>
+                </svg>

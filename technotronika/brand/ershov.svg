@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="person__art" viewBox="0 0 420 320" fill="none" aria-hidden="true">
+                <circle cx="210" cy="160" r="128" stroke="rgba(255,255,255,.09)" stroke-dasharray="2 9"/>
+                <circle cx="210" cy="160" r="86" stroke="#f5a03c" stroke-opacity="0.18"/>
+                <path d="M210 14v292M64 160h292" stroke="rgba(255,255,255,.06)"/>
+                <path d="M64 64h24M64 64v24M356 64h-24M356 64v24M64 256h24M64 256v-24M356 256h-24M356 256v-24" stroke="rgba(255,255,255,.22)"/>
+              </svg>

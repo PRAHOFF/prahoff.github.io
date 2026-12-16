@@ -1,0 +1,19 @@
+:root {
+  --bg: #26282b;
+  --bg-2: #202226;
+  --panel: #2f3236;
+  --panel-2: #202226;
+  --ink: #f4f0e8;
+  --muted: #aaa49a;
+  --faint: #7a756d;
+  --line: rgba(244, 240, 232, 0.115);
+  --line-2: rgba(244, 240, 232, 0.21);
+  --accent: #f5a03c;
+  --accent-rgb: 245, 160, 60;
+  --accent-hover: #ffb65e;
+  --accent-ink: #1b1c1e;
+  --font-d: "Unbounded", "Golos Text", system-ui, sans-serif;
+  --font-b: "Golos Text", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --ease: cubic-bezier(0.16, 0.8, 0.24, 1);
+}
