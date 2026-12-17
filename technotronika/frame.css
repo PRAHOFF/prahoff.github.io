@@ -990,6 +990,52 @@ footer .mail{margin-top:24px;font-size:clamp(15px,2vw,23px);color:var(--accent)}
 
 
 .cover h1{font-weight:470}.stage .eyebrow:before{background:var(--accent)}.company article{background-color:var(--panel)}.company .sec{scroll-margin-top:0}#menu .word{position:static;transform:none}.cover .stage .actions .secondary{color:var(--ink)}
+body:has(.launch) canvas{opacity:.22}
+body:has(.launch) header .word{position:static;transform:none;order:-1}
+body:has(.launch) header{display:flex;justify-content:space-between;padding-inline:5vw}
+body:has(.launch) header nav{font:500 15px var(--font-b);gap:2vw}
+body:has(.launch) footer :is(.versions,.btn,p:last-child){display:none}
+.launch{width:min(90%,1540px);margin:auto;min-height:clamp(640px,87svh,960px);padding:80px 0 110px;display:grid;grid-template-columns:46% 54%;align-items:center;font-family:var(--font-b);color:#f4f0e8}
+.launch svg{width:1.25em;height:1.25em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.launch button{cursor:pointer;color:inherit;font:inherit;border:none;background:none;transition:background .28s,color .28s}
+.sector,.sector button,.try,.try a,.dayline,.docket>div{display:flex;align-items:center;gap:9px}
+.sector{background:#191b1e;border:1px solid #ffffff16;width:fit-content;border-radius:30px;padding:4px;gap:0;color:#c6c6c5;font-size:15px}
+.sector button{padding:11px 18px;border-radius:24px}
+.sector button[aria-pressed=true]{background:linear-gradient(#46484b,#36383b);color:white;box-shadow:inset 0 1px #ffffff24,0 2px 7px #0004}
+.sector button:hover,.sector button[aria-pressed=true] svg,.launch h1 span{color:#ffad51}
+.launch h1{margin:38px 0 21px;font:500 min(4.24vw,73px)/1.14 var(--font-d);letter-spacing:-.065em;text-align:left}
+.pitch p{max-width:22em;color:#c2c3c5;font:400 clamp(18px,1.45vw,23px)/1.48 var(--font-b);margin:0}
+.try{margin-top:36px;gap:18px}
+.try a{padding:18px 24px;background:linear-gradient(115deg,#ffb65f,#f59c39);box-shadow:inset 0 1px #ffe0b9,0 7px 26px #ec8e2419;border-radius:16px;font-size:18px;color:#201b16;font-weight:600;gap:24px}
+.try a:hover{filter:brightness(1.08)}
+.try small{color:#b9b9ba;font-size:14px}
+.instrument{position:relative;isolation:isolate;font-size:min(1.1vw,19px);padding:0 3% 0 5%}
+.instrument:before{content:"";position:absolute;inset:-23% -6%;background:radial-gradient(ellipse at 61% 51%,#ec852c49,transparent 66%);z-index:-1}
+.planner{background:linear-gradient(145deg,#393b40,#222427 73%);border:1px solid #ffffff26;box-shadow:inset 0 1px #ffffff1a,0 36px 70px #10111599;border-radius:2em;padding:2em;transform:perspective(1150px) rotateY(-6deg) rotateX(4deg) rotateZ(-2deg)}
+.dayline{justify-content:space-between;margin-bottom:1.8em}
+.dayline strong{font:500 1.45em var(--font-d);letter-spacing:-.04em}
+.dayline span{color:#ccc;font-size:.92em}
+.diary{display:grid;grid-template-columns:4em repeat(3,1fr);grid-template-rows:2em repeat(4,5em);color:#bfc0c4}
+.diary i,.diary time{font:400 .88em var(--font-b);text-align:center}
+.diary time{text-align:left;transform:translateY(-.5em)}
+.diary i:nth-child(n+5){border-top:1px solid #ffffff15;border-left:1px solid #ffffff0d}
+.diary button{grid-area:2/2;margin:.24em;text-align:left;font-size:.88em;border-radius:.8em;padding:0 .85em;background:#38494a;color:#aeddd5;box-shadow:inset 3px 0 #83c2b7}
+.diary b{display:block;margin-bottom:.34em;font-weight:600}
+.diary button:nth-of-type(2){grid-area:3/3}
+.diary button:nth-of-type(3){grid-area:4/2}
+.diary button:nth-of-type(4){grid-area:2/4/4/5;margin-top:3em;background:#414355;color:#d2d6ff;box-shadow:inset 3px 0 #a8abde}
+.diary button:hover{filter:brightness(1.16)}
+.diary button[aria-pressed=true]{background:#ffb360;color:#302214;box-shadow:0 4px 24px #ff982639}
+.docket{position:absolute;right:0;bottom:-7%;width:58%;padding:1.55em;border-radius:1.35em;background:linear-gradient(125deg,#49494b,#303134);box-shadow:0 20px 48px #1119,inset 0 1px #ffffff26;border:1px solid #ffffff1f}
+.docket span{margin-left:auto;color:#d5d5d5}
+.docket strong{font-size:1.18em}
+.docket div+div{border-top:1px solid #ffffff1f;margin-top:1em;padding-top:1em}
+.docket svg{color:#ffad51}
+@media(max-width:960px){.launch{display:block;width:min(90%,600px);padding:48px 0 96px}.launch h1{font-size:min(9vw,60px);margin:26px 0 16px}.try{margin-top:24px}.instrument{margin-top:60px;font-size:min(2.18vw,15px);padding:0 2%}.pitch p{max-width:26em}.docket{width:63%;font-size:1.09em}.sector button{padding:10px 14px}.try a{padding:16px;gap:12px;font-size:16px}.try small{font-size:12px}.try{gap:12px}.diary button{font-size:1em;padding:0 .55em}.planner{padding:1.4em}.docket>div{gap:.35em}}
+
+body:has(.launch) main{padding-top:78px}.launch h1{letter-spacing:-.038em;font-weight:450}.launch{min-height:clamp(640px,84svh,960px)}@media(max-width:960px){.launch{padding-top:40px;min-height:0}.instrument{margin-top:42px}}
+.launch{overflow:visible}body:has(.launch) main{overflow-x:clip}.instrument:before{inset:-23% -4%}
+.instrument:before{pointer-events:none}.pitch{position:relative;z-index:1}@media(min-width:901px) and (max-width:960px){.launch{padding-top:78px}.pitch{display:flow-root}}
 
 .company .pshot__screen{position:relative;aspect-ratio:560/300}
 .company .pshot__art{display:block;width:100%;height:100%;object-fit:cover;object-position:top}

@@ -1,6 +1,6 @@
 const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const intro=document.querySelector('#intro');
-const opening=!reduced&&!document.referrer.startsWith(location.origin+'/');
+const opening=!document.querySelector(".launch")&&!reduced&&!document.referrer.startsWith(location.origin+'/');
 if(!opening)intro.remove();
 else {
  const since=performance.now()
