@@ -100,7 +100,7 @@ if(card){
   controls()
  }
  card.onclick=open
- card.setAttribute('aria-label','Открыть обзор Denta')
+ card.setAttribute('aria-label','Открыть 5 экранов Denta')
  card.onkeydown=e=>{if(['Enter',' '].includes(e.key)){e.preventDefault();if(!e.repeat)open()}}
  stage.onclick=zoom.onclick=()=>resetZoom(!stage.classList.contains('zoomed'))
  pause.onclick=toggle
